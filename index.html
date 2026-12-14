@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+  </head>
+  <body>
+    <form action="">
+      <div>
+        <label for="nama">Siapa nama anda ?</label>
+        <div>
+          <input type="text" name="nama" id="nama" />
+        </div>
+      </div>
+
+      <div>
+        <label for="umur">Berapa umur anda ?</label>
+        <div>
+          <input type="number" name="umur" id="umur" />
+        </div>
+      </div>
+
+      <div>
+        <label for="jenis-kelamin">Apa jenis kelamin anda ?</label>
+        <div>
+          <input
+            type="radio"
+            id="jenis-kelamin"
+            name="jenis-kelamin"
+            value="L"
+          />
+          Laki-laki
+          <input
+            type="radio"
+            id="jenis-kelamin"
+            name="jenis-kelamin"
+            value="P"
+          />
+          Perempuan
+        </div>
+      </div>
+
+      <div>
+        <label for="pilihan">Apakah anda perokok ?</label>
+        <div>
+          <input id="pilihan" type="radio" name="pilihan" value="Y" />
+          Ya
+          <input id="pilihan" type="radio" name="pilihan" value="T" />
+          Tidak
+        </div>
+      </div>
+
+      <div>
+        <label for="opsi-rokok"
+          >Jika anda perokok,rokok apa yang anda pernah coba?</label
+        >
+        <div>
+          <div>
+            <input
+              type="checkbox"
+              id="opsi-rokok"
+              value="Gudang Garam Filter"
+            />
+            Gudang Garam Filter
+          </div>
+
+          <div>
+            <input type="checkbox" id="opsi-rokok" value="Lucky Strike" />
+            Lucky Strike
+          </div>
+
+          <div>
+            <input type="checkbox" id="opsi-rokok" value="Marlboro" />
+            Marlboro
+          </div>
+
+          <div>
+            <input type="checkbox" id="opsi-rokok" value="Esse" />
+            Esse
+          </div>
+        </div>
+      </div>
+
+      <button type="submit">Kirim</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
