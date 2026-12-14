@@ -25,3 +25,7 @@ Formulir ini terdiri dari beberapa bagian input:
 ├── index.html   # Halaman utama yang berisi struktur form
 └── README.md    # Dokumentasi proyek
 ```
+
+## Gambar
+
+![form-pertanyaan](form.png)
