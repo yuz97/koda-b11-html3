@@ -18,14 +18,6 @@ Formulir ini terdiri dari beberapa bagian input:
 1. Simpan kode HTML ke dalam file bernama `index.html`.
 2. Klik dua kali file `index.html` atau buka melalui browser (Chrome, Edge, Firefox, dll.).
 
-## Struktur File
-
-```text
-.
-├── index.html   # Halaman utama yang berisi struktur form
-└── README.md    # Dokumentasi proyek
-```
-
 ## Gambar
 
 ![form-pertanyaan](form_data.jpg)
