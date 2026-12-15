@@ -85,8 +85,11 @@ span {
   text-align: center;
 }
 
-.wrap-table {
+div.wrap-table {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+table {
+  border: 1px;
 }
