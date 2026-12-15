@@ -4,26 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>form</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <form>
-      <div>
-        <label for="nama">Siapa nama anda ?</label>
+      <h1>Form survey rokok</h1>
+      <div class="card-nama">
+        <label for="nama">Siapa nama anda<span>*</span></label>
         <div>
-          <input type="text" name="nama" id="nama" />
+          <input type="text" name="nama" id="nama" placeholder="nama anda" />
         </div>
       </div>
 
-      <div>
-        <label for="umur">Berapa umur anda ?</label>
+      <div class="card-umur">
+        <label for="umur">Berapa umur anda <span>*</span></label>
         <div>
-          <input type="number" name="umur" id="umur" />
+          <input type="number" name="umur" id="umur" placeholder="umur anda" />
         </div>
       </div>
 
-      <div>
-        <label>Apa jenis kelamin anda ?</label>
-        <div>
+      <div class="card-kelamin">
+        <label>Apa jenis kelamin anda<span>*</span></label>
+        <div class="kelamin">
           <input type="radio" id="l" name="jenis-kelamin" value="Laki-laki" />
           <label for="l">Laki-laki</label>
           <input type="radio" id="p" name="jenis-kelamin" value="Perempuan" />
@@ -31,9 +33,9 @@
         </div>
       </div>
 
-      <div>
-        <label>Apakah anda perokok ?</label>
-        <div>
+      <div class="card-perokok">
+        <label>Apakah anda perokok <span>*</span></label>
+        <div class="rokok">
           <input id="y" type="radio" name="pilihan" value="Ya" />
           <label for="y">Ya</label>
           <input id="t" type="radio" name="pilihan" value="Tidak" />
@@ -41,33 +43,38 @@
         </div>
       </div>
 
-      <div>
-        <label>Jika anda perokok,rokok apa yang anda pernah coba?</label>
+      <div class="card-variant">
+        <label
+          >Jika anda perokok,rokok apa yang anda pernah coba
+          <span>*</span></label
+        >
         <div>
-          <div>
-            <input type="checkbox" id="rokok-1" value="Gudang Garam Filter" />
+          <div class="variant-rokok">
+            <input type="radio" id="rokok-1" value="Gudang Garam Filter" />
             <label for="rokok-1">Gudang Garam Filter</label>
           </div>
 
           <div>
-            <input type="checkbox" id="rokok-2" value="Lucky Strike" />
+            <input type="radio" id="rokok-2" value="Lucky Strike" />
             <label for="rokok-2"> Lucky Strike</label>
           </div>
 
           <div>
-            <input type="checkbox" id="rokok-3" value="Marlboro" />
+            <input type="radio" id="rokok-3" value="Marlboro" />
             <label for="rokok-3"> Marlboro</label>
           </div>
 
           <div>
-            <input type="checkbox" id="rokok-4" value="Esse" />
+            <input type="radio" id="rokok-4" value="Esse" />
             <label for="rokok-4"> Esse</label>
           </div>
         </div>
       </div>
 
-      <button type="submit">Kirim</button>
-      <button type="reset">Reset</button>
+      <div class="button">
+        <button type="submit" class="submit">Kirim</button>
+        <button type="reset" class="reset">Reset</button>
+      </div>
 
       <div>go to <a href="table.html">table</a></div>
     </form>

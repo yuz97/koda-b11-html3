@@ -1,0 +1,92 @@
+form > h1 {
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 200;
+}
+
+form {
+  margin-top: 30px;
+  border: 1px solid rgb(82, 80, 80);
+  padding: 10px;
+  width: 50%;
+  /* box-shadow: 0 2px 2px 2px rgb(0 0 0/8%); */
+}
+
+span {
+  color: red;
+}
+
+.card-nama,
+.card-umur,
+.card-kelamin,
+.card-perokok,
+.card-variant {
+  margin-top: 12px;
+  border: 1px solid rgb(185, 185, 185);
+  border-radius: 8px;
+  width: 96%;
+  height: 80px;
+  padding: 10px;
+}
+
+.card-variant {
+  height: 100%;
+}
+
+.kelamin,
+.rokok {
+  padding-top: 10px;
+}
+
+#nama,
+#umur {
+  border: unset;
+  width: 50%;
+  outline: none;
+  padding-top: 10px;
+  margin-top: 20px;
+  border-bottom: 1px solid gray;
+}
+.variant-rokok {
+  margin-top: 10px;
+}
+
+.button {
+  margin-top: 10px;
+}
+
+.button > .submit,
+.button > .reset {
+  border: unset;
+  width: 50px;
+  padding: 8px;
+  border-radius: 2px;
+  color: white;
+  margin: auto;
+  text-align: center;
+}
+
+.button > .submit {
+  background-color: blue;
+}
+.button > .submit:hover {
+  background-color: rgb(74, 94, 213);
+}
+
+.button > .reset {
+  background-color: red;
+}
+.button > .reset:hover {
+  background-color: rgb(243, 112, 112);
+}
+
+.table-title {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.wrap-table {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
