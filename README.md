@@ -28,4 +28,4 @@ Formulir ini terdiri dari beberapa bagian input:
 
 ## Gambar
 
-![form-pertanyaan](form.png)
+![form-pertanyaan](form_data.jpg)
