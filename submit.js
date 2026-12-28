@@ -1,5 +1,5 @@
 const users = window.localStorage.getItem("users");
-const newData = JSON.parse(users) || [];
+const newData = JSON.parse(users);
 const tbody = document.querySelector("#table-body");
 
 newData.forEach((item, index) => {
