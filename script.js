@@ -6,6 +6,8 @@ form.addEventListener("submit", (e) => {
   const formdata = new FormData(e.target);
   const data = Object.fromEntries(formdata.entries());
   fetchUser.push(data);
+  // console.log(fetchUser.push(data));
+
   window.localStorage.setItem("users", JSON.stringify(fetchUser));
 
   e.target.reset();
