@@ -25,3 +25,5 @@ Formulir ini terdiri dari beberapa bagian input:
 ## Submission Page
 
 ![submission](submission.png)
+
+![submission](sub.gif)
