@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <form>
+    <form id="form">
       <h1>Form survey rokok</h1>
       <div class="card-nama">
         <label for="nama">Siapa nama anda<span>*</span></label>
@@ -26,9 +26,9 @@
       <div class="card-kelamin">
         <label>Apa jenis kelamin anda<span>*</span></label>
         <div class="kelamin">
-          <input type="radio" id="l" name="jenis-kelamin" value="Laki-laki" />
+          <input type="radio" id="l" name="jenis_kelamin" value="Laki-laki" />
           <label for="l">Laki-laki</label>
-          <input type="radio" id="p" name="jenis-kelamin" value="Perempuan" />
+          <input type="radio" id="p" name="jenis_kelamin" value="Perempuan" />
           <label for="p">Perempuan</label>
         </div>
       </div>
@@ -50,22 +50,32 @@
         >
         <div>
           <div class="variant-rokok">
-            <input type="radio" id="rokok-1" value="Gudang Garam Filter" />
+            <input
+              type="radio"
+              name="variant"
+              id="rokok-1"
+              value="Gudang Garam Filter"
+            />
             <label for="rokok-1">Gudang Garam Filter</label>
           </div>
 
           <div>
-            <input type="radio" id="rokok-2" value="Lucky Strike" />
+            <input
+              type="radio"
+              name="variant"
+              id="rokok-2"
+              value="Lucky Strike"
+            />
             <label for="rokok-2"> Lucky Strike</label>
           </div>
 
           <div>
-            <input type="radio" id="rokok-3" value="Marlboro" />
+            <input type="radio" name="variant" id="rokok-3" value="Marlboro" />
             <label for="rokok-3"> Marlboro</label>
           </div>
 
           <div>
-            <input type="radio" id="rokok-4" value="Esse" />
+            <input type="radio" name="variant" id="rokok-4" value="Esse" />
             <label for="rokok-4"> Esse</label>
           </div>
         </div>
@@ -78,5 +88,6 @@
 
       <div>go to <a href="table.html">table</a></div>
     </form>
+    <script type="text/javascript" src="script.js"></script>
   </body>
 </html>
