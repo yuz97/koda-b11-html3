@@ -22,6 +22,6 @@ Formulir ini terdiri dari beberapa bagian input:
 
 ![form-pertanyaan](form.jpg)
 
-## Gambar Table
+## Submission Page
 
-![table](table-css.jpg)
+![submission](submission.png)

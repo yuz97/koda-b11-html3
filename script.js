@@ -9,5 +9,5 @@ form.addEventListener("submit", (e) => {
   window.localStorage.setItem("users", JSON.stringify(fetchUser));
 
   e.target.reset();
-  window.location.href = "./submition.html";
+  window.location.href = "./submission.html";
 });
