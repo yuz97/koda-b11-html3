@@ -20,10 +20,8 @@ Formulir ini terdiri dari beberapa bagian input:
 
 ## Gambar Form
 
-![form-pertanyaan](form.jpg)
+![form-pertanyaan](gform.jpg)
 
-## Submission Page
+## Table Survey
 
-![submission](submission.png)
-
-![submission](sub.gif)
+![submission](form.jpg)

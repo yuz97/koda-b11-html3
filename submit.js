@@ -1,20 +1,31 @@
-const content = document.createElement("div");
 const users = window.localStorage.getItem("users");
+const newData = JSON.parse(users) || [];
+const tbody = document.querySelector("#table-body");
 
-const newData = JSON.parse(users);
-newData.forEach((item) => {
-  const nama = (document.createElement("p").textContent = item.nama + " ");
-  const umur = (document.createElement("p").textContent = item.umur + " ");
-  const jenis_kelamin = (document.createElement("p").textContent =
-    item.jenis_kelamin + " ");
-  const pilihan = (document.createElement("p").textContent =
-    item.pilihan + " ");
+newData.forEach((item, index) => {
+  // console.log(item);
 
-  const variant = (document.createElement("p").textContent =
-    item.variant + " ");
+  const tr = document.createElement("tr");
 
-  const div = document.createElement("div");
-  div.append(nama, umur, jenis_kelamin, pilihan, variant);
-  content.append(div);
+  const tdNumber = document.createElement("td");
+  tdNumber.textContent = index + 1;
+
+  const tdName = document.createElement("td");
+  tdName.textContent = item.nama;
+
+  const tdAge = document.createElement("td");
+  tdAge.textContent = item.umur;
+
+  const tdGender = document.createElement("td");
+  tdGender.textContent = item.jenis_kelamin;
+
+  const tdPerokok = document.createElement("td");
+  tdPerokok.textContent = item.pilihan;
+
+  const tdVariant = document.createElement("td");
+  tdVariant.textContent = item.variant;
+
+  tr.append(tdNumber, tdName, tdAge, tdGender, tdPerokok, tdVariant);
+
+  tbody.appendChild(tr);
 });
-document.body.prepend(content);
