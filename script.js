@@ -6,7 +6,9 @@ form.on("submit", function (e) {
 
   const formData = new FormData(e.target);
   const data = Object.fromEntries(formData.entries());
-  getUser.push(data);
+  const variant = formData.getAll("variant");
+
+  getUser.push({ ...data, variant });
 
   window.localStorage.setItem("users", JSON.stringify(getUser));
 
