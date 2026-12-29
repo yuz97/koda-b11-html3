@@ -4,26 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>table survey</title>
-    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body class="body-table">
-    <h1 class="table-title">Table Survey</h1>
-    <div class="wrap-table">
-      <table
-        border="1"
-        cellspacing="0"
-        cellpading="0"
-        width="50%"
-        height="200px"
-      >
+    <h1 class="table-title text-center font-bold text-2xl my-10">
+      Table Survey
+    </h1>
+    <div class="d-flex">
+      <table class="table-fixed border p-2 rounded-md w-3/6 mx-auto">
         <thead>
           <tr height="35px" class="label">
-            <th>No</th>
-            <th>Nama</th>
-            <th>Umur</th>
-            <th>Jenis Kelamin</th>
-            <th>Perokok</th>
-            <th>Jenis Rokok</th>
+            <th class="border bg-sky-600 text-white p-5">No</th>
+            <th class="border bg-sky-600 text-white p-5">Nama</th>
+            <th class="border bg-sky-600 text-white p-5">Umur</th>
+            <th class="border bg-sky-600 text-white p-5">Jenis Kelamin</th>
+            <th class="border bg-sky-600 text-white p-5">Perokok</th>
+            <th class="border bg-sky-600 text-white p-5">Jenis Rokok</th>
           </tr>
         </thead>
 
@@ -31,7 +28,10 @@
       </table>
     </div>
     <br />
-    <p>klik <a href="index.html">here</a>, back to index</p>
+    <p class="text-center">
+      klik <a href="index.html" class="hover:text-red-700">here</a>, back to
+      index
+    </p>
     <script src="submit.js"></script>
   </body>
 </html>

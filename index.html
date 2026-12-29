@@ -4,54 +4,105 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>form</title>
-    <link rel="stylesheet" href="style.css" />
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body>
-    <form id="form">
-      <h1>Form survey rokok</h1>
-      <div class="card-nama">
-        <label for="nama">Siapa nama anda<span>*</span></label>
-        <div>
-          <input type="text" name="nama" id="nama" placeholder="nama anda" />
-        </div>
-      </div>
+    <form
+      id="form"
+      class="w-3/6 min-h-100 mx-auto mt-12 bg-[#8ABDE5] p-5 rounded-md"
+    >
+      <h1
+        class="font-bold text-2xl mb-5 text-[#313C6E] uppercase leading-4 text-center"
+      >
+        Form survey rokok
+      </h1>
 
-      <div class="card-umur">
-        <label for="umur">Berapa umur anda <span>*</span></label>
-        <div>
-          <input type="number" name="umur" id="umur" placeholder="umur anda" />
-        </div>
-      </div>
-
-      <div class="card-kelamin">
-        <label>Apa jenis kelamin anda<span>*</span></label>
-        <div class="kelamin">
-          <input type="radio" id="l" name="jenis_kelamin" value="Laki-laki" />
-          <label for="l">Laki-laki</label>
-          <input type="radio" id="p" name="jenis_kelamin" value="Perempuan" />
-          <label for="p">Perempuan</label>
-        </div>
-      </div>
-
-      <div class="card-perokok">
-        <label>Apakah anda perokok <span>*</span></label>
-        <div class="rokok">
-          <input id="y" type="radio" name="pilihan" value="Ya" />
-          <label for="y">Ya</label>
-          <input id="t" type="radio" name="pilihan" value="Tidak" />
-          <label for="t">Tidak</label>
-        </div>
-      </div>
-
-      <div class="card-variant">
-        <label
-          >Jika anda perokok,rokok apa yang anda pernah coba
-          <span>*</span></label
+      <label class="block">
+        <span
+          class="after:content-['*'] after:ml-0.5 after:text-red-500 text-sm font-medium text-slate-700"
         >
+          Siapa nama anda
+        </span>
+        <input
+          type="text"
+          name="nama"
+          id="nama"
+          class="mt-1 w-64 p-2 bg-white border shadow-sm border-slate-300 placeholder-slate-400 focus:outline-none focus:border-sky-500 focus:ring-sky-500 block w-full rounded-md sm:text-sm focus:ring-1"
+          placeholder="masukkan nama"
+        />
+      </label>
+
+      <label class="block mt-4">
+        <span
+          class="after:content-['*'] after:ml-0.5 after:text-red-500 block text-sm font-medium text-slate-700"
+        >
+          Berapa umur anda
+        </span>
+        <input
+          type="age"
+          name="umur"
+          id="umur"
+          class="mt-1 w-64 p-2 bg-white border shadow-sm border-slate-300 placeholder-slate-400 focus:outline-none focus:border-sky-500 focus:ring-sky-500 block w-full rounded-md sm:text-sm focus:ring-1"
+          placeholder="masukkan umur"
+        />
+      </label>
+
+      <label class="block mt-4">
+        <span
+          class="after:content-['*'] after:ml-0.5 after:text-red-500 block text-sm font-medium text-slate-700"
+        >
+          Apa jenis kelamin anda
+        </span>
+        <input
+          type="radio"
+          name="jenis_kelamin"
+          id="l"
+          class="peer/lk"
+          value="Laki-laki"
+        />
+        <label for="l" class="peer-checked/lk">Laki-laki</label>
+
+        <input
+          type="radio"
+          name="jenis_kelamin"
+          id="p"
+          class="peer/pr"
+          value="Perempuan"
+        />
+        <label for="p" class="peer-checked/pr">Perempuan</label>
+      </label>
+
+      <label class="block mt-4">
+        <span
+          class="after:content-['*'] after:ml-0.5 after:text-red-500 block text-sm font-medium text-slate-700"
+        >
+          Apakah anda perokok
+        </span>
+        <input type="radio" name="pilihan" id="ya" class="peer/ya" value="Ya" />
+        <label for="ya" class="peer-checked/lk">Ya</label>
+
+        <input
+          type="radio"
+          name="pilihan"
+          id="tidak"
+          class="peer/tidak"
+          value="Tidak"
+        />
+        <label for="tidak" class="peer-checked/tidak">Tidak</label>
+      </label>
+
+      <label class="block mt-4">
+        <span
+          class="after:content-['*'] after:ml-0.5 after:text-red-500 block text-sm font-medium text-slate-700"
+          >Jika anda perokok,rokok apa yang anda pernah coba
+        </span>
         <div>
-          <div class="variant-rokok">
+          <div>
             <input
               type="checkbox"
+              class="checked:bg-red-500"
               name="variant"
               id="rokok-1"
               value="Gudang Garam Filter"
@@ -84,14 +135,26 @@
             <label for="rokok-4"> Esse</label>
           </div>
         </div>
+      </label>
+
+      <div class="mt-5 mb-2">
+        <button
+          type="submit"
+          class="px-5 py-2 mr-1 w-50 h-50 bg-blue-600 hover:bg-blue-400 rounded-md text-white"
+        >
+          Kirim
+        </button>
+        <button
+          type="reset"
+          class="px-5 py-2 w-50 h-50 bg-red-500 hover:bg-red-400 rounded-md text-white"
+        >
+          Reset
+        </button>
       </div>
 
-      <div class="button">
-        <button type="submit" class="submit">Kirim</button>
-        <button type="reset" class="reset">Reset</button>
+      <div>
+        go to <a href="table.html" class="hover:text-blue-700">table</a>
       </div>
-
-      <div>go to <a href="table.html">table</a></div>
     </form>
     <script type="text/javascript" src="script.js"></script>
   </body>

@@ -1,31 +1,35 @@
 const users = window.localStorage.getItem("users");
 const newData = JSON.parse(users);
-const tbody = document.querySelector("#table-body");
 
 newData.forEach((item, index) => {
-  // console.log(item);
+  const tbody = $("#table-body");
+  const tr = $("<tr></tr>");
+  tr.addClass("odd:bg-white even:bg-sky-400");
 
-  const tr = document.createElement("tr");
+  const number = $("<td></td>");
+  $(number[0]).text(index + 1);
+  $(number[0]).addClass("border border-gray-300 text-center p-2");
 
-  const tdNumber = document.createElement("td");
-  tdNumber.textContent = index + 1;
+  const name = $("<td></td>");
+  $(name[0]).text(`${item.nama}`);
+  $(name[0]).addClass("border border-gray-300 text-center p-2");
 
-  const tdName = document.createElement("td");
-  tdName.textContent = item.nama;
+  const age = $("<td></td>");
+  $(age[0]).text(`${item.umur}`);
+  $(age[0]).addClass("border border-gray-300 text-center p-2 ");
 
-  const tdAge = document.createElement("td");
-  tdAge.textContent = item.umur;
+  const gender = $("<td></td>");
+  $(gender[0]).text(`${item.jenis_kelamin}`);
+  $(gender[0]).addClass("border border-gray-300 text-center p-3");
 
-  const tdGender = document.createElement("td");
-  tdGender.textContent = item.jenis_kelamin;
+  const choose = $("<td></td>");
+  $(choose[0]).text(`${item.pilihan}`);
+  $(choose[0]).addClass("border border-gray-300 text-center p-2");
 
-  const tdPerokok = document.createElement("td");
-  tdPerokok.textContent = item.pilihan;
+  const variant = $("<td></td>");
+  $(variant[0]).text(`${item.variant}`);
+  $(variant[0]).addClass("border border-gray-300 text-center p-2");
 
-  const tdVariant = document.createElement("td");
-  tdVariant.textContent = item.variant;
-
-  tr.append(tdNumber, tdName, tdAge, tdGender, tdPerokok, tdVariant);
-
-  tbody.appendChild(tr);
+  tr.append(number, name, age, gender, choose, variant);
+  tbody.append(tr);
 });

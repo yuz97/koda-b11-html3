@@ -1,14 +1,14 @@
-const form = document.getElementById("form");
-const fetchUser = JSON.parse(window.localStorage.getItem("users")) || [];
+const form = $("#form");
+const getUser = JSON.parse(window.localStorage.getItem("users")) || [];
 
-form.addEventListener("submit", (e) => {
+form.on("submit", function (e) {
   e.preventDefault();
-  const formdata = new FormData(e.target);
-  const data = Object.fromEntries(formdata.entries());
-  fetchUser.push(data);
-  // console.log(fetchUser.push(data));
 
-  window.localStorage.setItem("users", JSON.stringify(fetchUser));
+  const formData = new FormData(e.target);
+  const data = Object.fromEntries(formData.entries());
+  getUser.push(data);
+
+  window.localStorage.setItem("users", JSON.stringify(getUser));
 
   e.target.reset();
   window.location.href = "./table.html";

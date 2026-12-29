@@ -8,4 +8,4 @@ Halaman web sederhana berbasis HTML yang menampilkan formulir survei singkat men
 
 ## Table Survey
 
-![submission](form.jpg)
+![submission](table.jpg)
